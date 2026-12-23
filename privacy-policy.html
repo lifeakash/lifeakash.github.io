@@ -435,7 +435,7 @@ a {
 
 <div class="content-container">
   <h1>Privacy Policy</h1>
-  <p class="subtitle">Effective Date: November 2026 • AKD Studio</p>
+  <p class="subtitle">Effective Date: December 2026 • AKD Studio</p>
 
   <p>
     This Privacy Policy describes how AKD Studio ("we", "us", or "our") handles your information in the <strong>GeoStamp Camera</strong> mobile application (the "App"). We respect your privacy and are committed to protecting it through transparent practices.
@@ -443,28 +443,29 @@ a {
 
   <div class="policy-card">
     <h2>1. Information Collection and Permissions</h2>
-    <p>To provide core GPS stamping and photographic verification features, the App requests the following permissions:</p>
+    <p>To provide core GPS photo/video stamping and verification features, the App requests the following permissions and data types:</p>
     <ul>
-      <li><strong>Location Information:</strong> Real-time geographic coordinates (latitude, longitude, altitude) via your device's built-in GNSS/GPS sensor. This data is processed strictly on-device to watermark your photos with addresses, coordinates, and mini-map overlays.</li>
-      <li><strong>Camera &amp; Media Access:</strong> Required to capture photos and save the stamped images directly to your local device storage.</li>
-      <li><strong>Device Information:</strong> Non-personal device model and OS version information to display optional hardware verification (e.g., the "Captured by" signature).</li>
+      <li><strong>Location Information (Precise &amp; Approximate):</strong> Real-time geographic coordinates (latitude, longitude, altitude, speed) via your device's built-in GNSS/GPS sensor and Google Play Services Location. Used to watermark your photos and videos with street addresses, coordinates, weather, and live map overlays.</li>
+      <li><strong>Camera, Microphone &amp; Media Access:</strong> Required to capture photos, record MP4 videos with audio (<code>CAMERA</code> and <code>RECORD_AUDIO</code>), and save the stamped media directly to your local device storage.</li>
+      <li><strong>Device or Other IDs:</strong> Advertising ID (<code>com.google.android.gms.permission.AD_ID</code>), Firebase installation/app instance IDs, and device model/OS details used by integrated SDKs for advertising, analytics, push notifications, and fraud prevention.</li>
     </ul>
   </div>
 
   <div class="policy-card">
     <h2>2. Local On-Device Storage &amp; Data Privacy</h2>
     <ul>
-      <li><strong>100% Local Storage:</strong> All photos taken with GeoStamp Camera remain on your personal device. We do not upload, host, or store your photos on our servers.</li>
-      <li><strong>No Location Tracking Database:</strong> We do not track, profile, or store your personal location history on any external servers or cloud databases.</li>
+      <li><strong>100% Local Media Storage:</strong> All photos and videos captured with GeoStamp Camera remain on your personal device. We do not upload, host, or store your captured photos or videos on our own servers.</li>
+      <li><strong>No Personal Location History Database:</strong> We do not maintain an external server database tracking your personal location history.</li>
     </ul>
   </div>
 
   <div class="policy-card">
-    <h2>3. Third-Party Services &amp; Advertisements</h2>
-    <p>The App integrates trusted third-party SDKs for core functionality:</p>
+    <h2>3. Third-Party Services, Analytics &amp; Advertisements</h2>
+    <p>The App integrates trusted third-party SDKs, which may collect and process Device or other IDs, approximate/precise location, and app diagnostics over encrypted HTTPS connections:</p>
     <ul>
-      <li><strong>Google Play Services:</strong> Location provider and Google Maps integration.</li>
-      <li><strong>Google AdMob:</strong> We display non-intrusive banner ads. AdMob may process non-sensitive device identifiers and IP addresses to serve compliant advertisements. GeoStamp Camera does not use invasive interstitial video popups during photo shooting.</li>
+      <li><strong>Google Play Services Location &amp; Google Maps SDK:</strong> Provides high-accuracy location resolution, reverse geocoding, and live map rendering.</li>
+      <li><strong>Google AdMob &amp; Google UMP Consent:</strong> Displays minimal banner advertisements and manages user privacy/consent preferences. AdMob may collect and share Device or other IDs (Advertising ID) and IP addresses for ad delivery, measurement, and fraud prevention.</li>
+      <li><strong>Firebase Analytics &amp; Firebase Cloud Messaging (FCM):</strong> Collects anonymized app usage diagnostics/analytics and device tokens to deliver optional push notifications and improve app stability.</li>
       <li><strong>OpenStreetMap &amp; Yandex:</strong> Map and satellite tile imagery providers.</li>
     </ul>
   </div>
@@ -475,8 +476,8 @@ a {
   </div>
 
   <div class="policy-card">
-    <h2>5. Security</h2>
-    <p>We value your trust. Because all photos and location watermarks are processed and saved locally on your device, your images remain under your direct control without being transmitted across the internet.</p>
+    <h2>5. Security &amp; Encryption in Transit</h2>
+    <p>All network communications between the App and integrated SDKs are encrypted in transit using HTTPS/TLS (cleartext traffic disabled). Your stamped photos and videos remain stored locally under your direct control.</p>
   </div>
 
   <div class="policy-card">
